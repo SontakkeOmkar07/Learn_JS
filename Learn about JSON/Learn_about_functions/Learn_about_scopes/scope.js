@@ -34,6 +34,7 @@ let a = 100; // a is declared in the global scope .
     //kyu ki jo hamne fun banaya hai usko hamne variable ke sath assign kiya hai
 // isiliye hame usko pahle declare karna padega ya phir usko function expression ke sath likhna padega
 
+
     const addtwo = function(num){
       return num + 2;
     }

@@ -1,0 +1,2 @@
+myHeroes.omkar()
+// myHeroes.heyOmkar()

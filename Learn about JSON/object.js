@@ -25,14 +25,16 @@ console.log(Age); // Output: 20
 // jaise - [{},{},{}]- ye array hai aur isme object hai
 // aur agar hame sirf object banana hai to {} use karte hai
 
-{
-    "name": "Omkar",
-    "age": 20,
-    "isStudent": true,
-    "subjects": ["Math", "Science", "English"],
-    "address": {
-        "city": "Ichalkaranji",
-        "state": "Maharashtra",
-        "country": "India"
-    }        
-}
+const {address:add}=studentDetails;
+console.log(add);
+// {
+//     name= "Omkar",
+//     age= 20,
+//     isStudent= true,
+//     subjects= ["Math", "Science", "English"],
+//     address= {
+//         "city": "Ichalkaranji",
+//         "state": "Maharashtra",
+//         "country": "India"
+//     }        
+// }
